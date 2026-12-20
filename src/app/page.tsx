@@ -277,6 +277,18 @@ const EDITIONS: Edition[] = [
     lineUp: 'DJ Virtual, DJ Soundset, DJ Valliant, Kokus the DJ, DJ Tickle · Avatar, Sammie Kiss, Hypeman Teddy Bee, Hypeman Uniqhe Emmy, Rayotherboss · Paraleky, Prince BTR, Winose, Kalabeez',
     flyerKeyword: 'fuoye all star monday',
   },
+  {
+    key: 'groove-garden-christmas-maza',
+    title: 'Groove Garden - Christmas Maza',
+    dateKey: '2026-12-21',
+    dateLabel: 'Monday, December 21, 2026',
+    time: '9 PM till Sunrise',
+    venue: 'Champions Cottage, FUOYE Phase 1 Road, Oye-Ekiti',
+    ticket: 'Walk in ₦1,000',
+    cabana: 'Strictly by Reservation',
+    lineUp: 'Avatar, Sammie Kiss, DJ Virtual, DJ Kaysmart',    
+    flyerKeyword: 'groove garden - christmas maza',
+  },
 ]
 
 const NEXT_EVENT_PLACEHOLDER: Edition = {
